@@ -95,7 +95,34 @@
 - **智商无差异**：男女在一般智力（g / 总体 IQ）上**没有可靠差异**，是学界共识。
 - **理工科无先天优劣**：数学等学科的性别差距，主流证据指向**社会文化因素**（刻板印象威胁、期待、机会），而非天生脑结构。跨国数据显示**社会越平等，数学性别差距越小甚至消失**。Hyde 的"**性别相似性假说（Gender Similarities Hypothesis）**"用大量元分析证明：男女在绝大多数认知维度上**相似远大于差异**。
 
-## 六、结论：好的结论，值得配一个真实的解释
+## 六、发育起源："默认女性 + 睾酮改装"是过时的简化
+
+常见的通俗说法是："胚胎默认发育成女性，男性是睾酮刺激后被'改装'出来的。"这个说法抓住了经典模型的方向，但已被更新，需要分两层看。
+
+**身体 / 生殖道层面**（经典 Jost 模型，俗称"夏娃原则"）：
+- 早期哺乳动物胚胎带**双潜能性腺**与两套管道原基。
+- Y 染色体上的 **SRY** 基因把性腺变成睾丸；睾丸分泌**睾酮**（发育男性内生殖结构）和**抗苗勒管激素 AMH**（使 Müllerian 管退化）。
+- 无睾丸信号 → 走向女性通路。在生殖道这一层，"默认女性"大体成立。
+
+**但"女性=被动默认"已被推翻**：卵巢发育由 **WNT4、RSPO1、FOXL2、β-catenin** 等基因**主动驱动**，睾丸通路与卵巢通路**互相拮抗**；FOXL2 甚至终身主动维持卵巢身份。更准确的图景是"**两条主动通路的拉锯**"，而非"默认 + 改装"。
+
+**大脑层面**（组织–激活假说，Phoenix et al. 1959）：睾酮（啮齿动物中先经芳香化酶转为雌二醇）在围产期关键窗口对脑产生**永久"组织性"塑造**，青春期激素再"激活"。"改装脑"抓住了这一核心，但要打三点折扣：
+1. "男性化"本身是**主动分子过程**（前列腺素、细胞凋亡差异等），不是机械叠加；
+2. **性染色体基因可绕过激素直接作用于脑**（Arnold 的"四核基因型"实验）；
+3. **人类证据薄弱**——组织效应在小鼠中扎实，在人脑中多为间接推断（如 CAH 研究），且人脑性别差异本就很小。把"改装脑"外推到人类行为差异，极易再度滑入神经神话。
+
+## 七、成绩的"分布"差异：男性更大变异假说
+
+除了均值，还有人关注**分布形状**："男生成绩两极分化（高低分都更多），女生更集中，均值却差不多。"这对应一个正式假说——**"男性更大变异假说"（Greater Male Variability Hypothesis）**。
+
+- **现象**：常用**方差比 VR（男/女方差）**衡量，数学、科学等成绩上通常在 **1.05–1.20**——男生变异略大。大样本证据见 Hedges & Nowell (1995, *Science*)、Machin & Pekkarinen (2008, *Science*)。但 VR≈1.1 意味着差异很小，**推不出"男生里天才更多"**。
+- **"源于脑结构"解释很弱**：常被引用的是 **X 连锁遗传变异假说**（男性半合子 → X 相关性状表型变异天然更大），机制真实但量级有争议，且是常数，**无法解释跨国差异**。直接归因脑结构则几乎无实证支持。
+- **社会因素很可能是主要驱动**：最有力的证据是 **VR 随国家与时代大幅波动**——若纯生物决定就该恒定。Kane & Mertz (2012, *Notices of the AMS*) 分析 PISA/TIMSS 后认为，更大男性变异**并非普世现象**，主要由社会文化因素驱动。此外男生**低分尾**被行为问题、ADHD、辍学、学业脱离等社会因素显著加厚，制造出"两极分化"的外观。
+- **平衡结论**：生物成分可能存在但很小，**社会文化因素足以解释大部分跨群体、跨时代的变异**。（相关争论见"性别平等悖论"文献，如 Stoet & Geary，但其方法受到不少批评。）
+
+至此，我们在**三个层面**各澄清了一个常见误解：**均值**（无可靠差异）、**分布**（更大变异主要是社会因素）、**参与度 / 学科**（理工科无先天优劣）。
+
+## 八、结论：好的结论，值得配一个真实的解释
 
 那位博主想传达的**大方向是健康、负责任的**，和 Eliot、Halpern 一派一致——反对用脑差异搞性别决定论，强调后天可塑与机会平等。但她用来支撑的"神经元密度/传输路径"那套机制是**没有实证支持的神经神话**。
 
@@ -120,3 +147,9 @@
 7. Pakkenberg, B., & Gundersen, H. J. G. (1997). Neocortical neuron number in humans: Effect of sex and age. （体视学计数，皮层神经元总数）https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00508/full
 8. Rabinowicz, T., et al. (1999). Gender differences in the human cerebral cortex: More neurons in males; more processes in females. https://journals.sagepub.com/doi/10.1177/088307389901400207
 9. Hyde, J. S. (2005). The gender similarities hypothesis. *American Psychologist*.（性别相似性假说，元分析）
+10. Phoenix, C. H., Goy, R. W., Gerall, A. A., & Young, W. C. (1959). Organizing action of prenatally administered testosterone propionate... *Endocrinology*.（组织–激活假说奠基论文）
+11. Jost, A. (1953). Problems of fetal endocrinology: the gonadal and hypophyseal hormones. *Recent Progress in Hormone Research*.（"默认女性"经典模型）
+12. Arnold, A. P. (2009). The organizational–activational hypothesis as the foundation for a unified theory of sexual differentiation... *Hormones and Behavior*.（四核基因型 / 性染色体直接效应）
+13. Hedges, L. V., & Nowell, A. (1995). Sex differences in mental test scores, variability, and numbers of high-scoring individuals. *Science*, 269(5220), 41–45.
+14. Machin, S., & Pekkarinen, T. (2008). Global sex differences in test score variability. *Science*, 322(5906), 1331–1332.
+15. Kane, J. M., & Mertz, J. E. (2012). Debunking myths about gender and mathematics performance. *Notices of the AMS*, 59(1), 10–21.

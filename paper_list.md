@@ -11,3 +11,9 @@
 - Eliot et al. (2021), *Neurosci Biobehav Rev* — Dump the "dimorphism": https://www.sciencedirect.com/science/article/pii/S0149763421000804
 - Halpern, Eliot, Bigler et al. (2011), *Science* — The pseudoscience of single-sex schooling: https://www.science.org/doi/10.1126/science.1205031
 - Rabinowicz et al. (1999) — Gender differences in the human cerebral cortex: https://journals.sagepub.com/doi/10.1177/088307389901400207
+- Phoenix, Goy, Gerall & Young (1959), *Endocrinology* — 组织–激活假说奠基论文
+- Jost (1953) — "默认女性"性别分化经典模型
+- Arnold (2009), *Horm Behav* — 四核基因型 / 性染色体直接效应
+- Hedges & Nowell (1995), *Science* — Sex differences in mental test scores and variability
+- Machin & Pekkarinen (2008), *Science* — Global sex differences in test score variability
+- Kane & Mertz (2012), *Notices of the AMS* — Debunking myths about gender and mathematics performance
